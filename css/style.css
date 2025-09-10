@@ -1,0 +1,195 @@
+body {
+    line-height: 1.9;
+    font-family: century-gothic, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+/********* Start Global *********/
+.main-color {color: #37aec3}
+
+input:focus-visible {outline: none;}
+
+.btn {transition: all 0.3s;}
+
+.btn:hover {
+    color: #37aec3;
+    background-color: #fff;
+    border: 1px solid #37aec3;
+}
+/********* End Global *********/
+
+
+.header{
+    background-color: #1E202B;
+}
+
+
+.header h1{
+color:#FFFFFF;
+
+font-family: "Roboto", "Open Sans", sans-serif;
+font-size: 20px;
+font-weight: 700;
+}
+.header .headertext ,.headerimg {
+    height: 30px;
+}
+div {
+    display: block;
+}
+body {
+    color: #bfc1c8;
+    font-family: "Roboto", "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.5;}
+.header .nav ul {
+    list-style: none;
+
+padding-left: 250px;
+
+}
+.header .nav ul li a{
+    color: white;
+    padding: 20px;
+   font-size: 14px;
+   font-weight: 300;
+   text-decoration: none;
+   
+   
+
+}
+.header .nav ul li:hover{
+    color: #009AD8;
+    border:2px solid #009AD8;
+    border-radius: 30px;  
+}
+
+
+.bodysection input{
+    background-color: #1E202B;
+   color:white
+}
+.bodysection button{
+    color:white;
+    background-color: #009AD8;
+}
+
+
+
+
+
+/********* Start Display Temp *********/ 
+
+
+.bg-color
+{
+    height: 100%;
+    background: linear-gradient(#00000073, #00000073), url("../images/banner.png");
+}
+
+.display-temp .search {width: 62%;}
+
+.display-temp #search-bar {
+    padding: 5px 15px;
+    border: 1px solid #1E202B;;
+    border-radius: 20px;
+}
+
+.display-temp .temp-card {
+    width: 32%;
+    border-radius: 5px;
+}
+
+.display-temp .temp-card:first-of-type {
+    background-color: #1E202B;;
+}
+.display-temp .temp-card:first-of-type h2 {
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.display-temp .temp-card:first-of-type .day-and-date {
+    background-color: #15192c;;
+}
+
+.display-temp .temp-card:nth-of-type(2) {
+    margin-left: 2%;
+    margin-right: 2%;
+}
+
+.display-temp .temp-card:nth-of-type(2), 
+.display-temp .temp-card:nth-of-type(3) {
+    background-color: #1E202B;;
+    transition: all 0.3s;
+}
+
+.display-temp .temp-card:nth-of-type(2):hover,
+.display-temp .temp-card:nth-of-type(3):hover {background-color: #2d4c52;}
+
+.display-temp .temp-card .day-and-date {
+    background-color: #1E202B;;
+    color: #bfc1c8;
+    padding: 10px 25px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.display-temp .temp-card .day-and-date p {margin: 0 !important;}
+
+.display-temp .temp-card #location {
+    font-size: 22px;
+    text-shadow: 0 0 1px #fff,  0 0 1px #fff
+}
+
+.display-temp .temp-card .temp-datails {
+    padding: 25px;
+    color: #fff;
+}
+
+.display-temp .temp-card .temp-datails #today-description,
+.display-temp .temp-card .temp-datails .nextDay-description {
+    font-size: 14px;
+    color: #455a64;
+    text-shadow: 0 0 1px #455a64,  0 0 1px #455a64;
+}
+/* Small to Medium Screen */
+@media (max-width: 991px) 
+{
+ 
+
+    /* Display Temp */
+    .display-temp .city-temp {display: block !important;}
+
+    .display-temp #search-bar {margin-bottom: 10px !important;}
+
+    .display-temp .search,
+    .display-temp .temp-card {
+        width: 100%;
+        margin: 20px 0 !important;
+    }
+
+    
+}
+/********* End Display Temp *********/ 
+
+footer{
+    background-color: #1E202B;
+    padding: 10px 0;
+}
+footer i {
+    margin-right: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
